@@ -1,0 +1,4 @@
+# Excel export and portable IANA time-zone data for zoneinfo.
+openpyxl>=3.1,<4
+tzdata>=2024.1
+truststore>=0.10,<1

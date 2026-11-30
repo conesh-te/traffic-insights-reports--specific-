@@ -1,0 +1,26 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local credentials and certificates
+*.token
+*.key
+*.pem
+
+# Generated reports contain account traffic data
+reports/
+*-preview.html
+*-preview.xlsx
+
+# OS/editor files and logs
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
